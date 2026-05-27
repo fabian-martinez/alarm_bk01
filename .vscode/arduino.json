@@ -1,0 +1,7 @@
+{
+    "port": "/dev/tty.usbmodem101",
+    "board": "attiny:avr:ATtinyX5",
+    "sketch": "Software/src/main/main.ino",
+    "configuration": "cpu=attiny85,clock=internal8",
+    "programmer": "arduinoasisp"
+}

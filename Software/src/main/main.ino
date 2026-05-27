@@ -1,5 +1,6 @@
 #include <avr/io.h>
 #include <avr/interrupt.h>
+#include <avr/iotn85.h>
 
 #define INT_PIN PB4           
 #define PCINT_VECTOR PCINT0_vect      // This step is not necessary - it's a naming thing for clarit
@@ -38,7 +39,7 @@ void setup() {
   
   cli();                            // Disable interrupts during setup
   
-  sensibilityValue = analogRead(SENSIBILTY_PIN)*100; /// 4500 y 2200
+  sensibilityValue = analogRead(SENSIBILTY_PIN)*50; /// 4500 y 2200
   alarm = false;
 
   PCMSK |= (1 << INT_PIN);          // Enable interrupt handler (ISR) for our chosen interrupt pin (PCINT1/PB1/pin 6)
